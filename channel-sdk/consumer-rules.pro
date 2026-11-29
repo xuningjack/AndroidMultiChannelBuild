@@ -1,0 +1,2 @@
+-keep class com.pwrd.util.ChannelUtil { *; }
+-keep class com.pwrd.util.ChannelInfo { *; }
